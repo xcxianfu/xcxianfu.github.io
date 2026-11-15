@@ -113,13 +113,6 @@ window.RESEARCH_SITE = {
       ]
     },
     {
-      "date": "2025-06",
-      "type": "Talk",
-      "title": "AI for Wireless: From Simulation to Real",
-      "summary": "Invited talk at the University of Electronic Science and Technology of China.",
-      "body": "I gave the invited talk “AI for Wireless: From Simulation to Real” at the University of Electronic Science and Technology of China in June 2025."
-    },
-    {
       "date": "2025-01",
       "type": "Project",
       "title": "Brain-computer communication and brain networking",
