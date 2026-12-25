@@ -10,7 +10,7 @@ window.RESEARCH_SITE = {
     "6G & edge intelligence"
   ],
   "aboutHeading": "Xianfu Chen, Ph.D.",
-  "bio": "I am Chief Research Engineer at Shenzhen CyberAray Network Technology Co., Ltd., and an Adjunct Professor at the Shanghai Advanced Research Institute, Chinese Academy of Sciences. My work connects machine learning with wireless communications, edge computing, and network resource management.\n\nBefore joining CyberAray in 2023, I spent more than a decade at VTT Technical Research Centre of Finland. I received my Ph.D. in Information and Communication Engineering from Zhejiang University in 2012.",
+  "bio": "I am an Adjunct Professor at the Shenzhen Research Institute of Big Data and at the Shanghai Advanced Research Institute, Chinese Academy of Sciences. My work connects machine learning with wireless communications, edge computing, and network resource management.\n\nPreviously, I spent more than a decade at VTT Technical Research Centre of Finland. I received my Ph.D. in Information and Communication Engineering from Zhejiang University in 2012.",
   "links": [
     {
       "label": "Google Scholar",
@@ -3872,3 +3872,4 @@ window.RESEARCH_SITE = {
     }
   ]
 };
+
